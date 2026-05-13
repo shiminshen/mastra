@@ -1,5 +1,15 @@
 # mastra
 
+## 1.9.1-alpha.1
+
+### Patch Changes
+
+- Re-prompt the Mastra Observability question when the browser sign-in flow fails or is cancelled in `mastra init` / `create-mastra`, instead of leaving the CLI stuck. Picking "No" on the retry is a clean way to continue without observability. ([#16538](https://github.com/mastra-ai/mastra/pull/16538))
+
+- Updated dependencies [[`3e63fca`](https://github.com/mastra-ai/mastra/commit/3e63fca7aa41269b2a9518effdd09b8ab8f1ff04), [`bc386e0`](https://github.com/mastra-ai/mastra/commit/bc386e08249dd30f3e66cf59de0c151a8dc26afb)]:
+  - @mastra/core@1.33.1-alpha.1
+  - @mastra/deployer@1.33.1-alpha.1
+
 ## 1.9.1-alpha.0
 
 ### Patch Changes
